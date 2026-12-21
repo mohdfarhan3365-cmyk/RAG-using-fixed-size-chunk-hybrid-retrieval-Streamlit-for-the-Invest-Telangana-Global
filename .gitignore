@@ -1,0 +1,20 @@
+# Secrets and local configuration
+.env
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Generated vector indexes and uploaded user documents
+data/index/*
+!data/index/.gitkeep
+data/uploads/*
+!data/uploads/.gitkeep
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
